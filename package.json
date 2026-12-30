@@ -1,0 +1,15 @@
+{
+  "name": "foodchain",
+  "productName": "Foodchain",
+  "version": "1.0.0",
+  "description": "Permainan ular tangga rantai makanan",
+  "main": "js/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . Foodchain --platform=win32 --arch=x64 --out=hasil --overwrite --asar --ignore=^/hasil"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.8.2"
+  }
+}

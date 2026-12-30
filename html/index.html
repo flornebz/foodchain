@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foodchain</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<section id="intro" hidden aria-label="Animasi pembuka: rantai makanan dari tanaman sampai elang">
+<div id="bulan"></div><img class="lt" id="lj" data-gambar="latar-jauh" alt=""><img class="lt" id="ld" data-gambar="latar-dekat" alt="">
+<img class="mh" id="i-tanaman" data-gambar="org-tanaman" alt=""><img class="mh" id="i-belalang" data-gambar="org-belalang" alt=""><div id="lidah"></div><img class="mh" id="i-katak" data-gambar="org-katak" alt=""><img class="mh" id="i-ular" data-gambar="org-ular" alt=""><img class="mh" id="i-elang" data-gambar="org-elang" alt="">
+<div class="hap" id="hap">Hap!</div><div id="rantai"></div><div id="judul"></div>
+<div id="lewat">Klik untuk lewati</div>
+<div id="klik"><b style="display:inline-block">Klik di mana saja untuk mulai</b></div>
+</section>
+
+<section class="layar" id="menu">
+<div id="daunan"></div>
+<img class="mular" data-gambar="ular-hero" alt="">
+<div class="mkr k1"><img data-gambar="kartu-fotosintesis" alt=""></div><div class="mkr k2"><img data-gambar="kartu-jaring" alt=""></div><div class="mkr k3"><img data-gambar="kartu-predator" alt=""></div>
+<div class="tgh">
+<h1 aria-label="Foodchain" id="mj"></h1>
+<div class="rt" id="rt"></div>
+<nav>
+<button class="go" id="m-lanjut" hidden>Lanjutkan permainan</button>
+<button class="go" id="m-baru">Main baru</button>
+<button class="btn" data-ke="cara">Cara bermain</button>
+</nav>
+</div>
+</section>
+
+<section class="layar" id="siap" hidden>
+<div class="isi">
+<header class="atas"><h1>Mau main berapa lama?</h1><button class="btn" data-ke="menu">Kembali ke menu</button></header>
+<div class="tk" id="tk"></div>
+
+<div class="form">
+<label class="nm">Nama pemain 1<span><img data-gambar="pion-hutan" alt=""><input id="nama1" maxlength="18" value="Forest Guardian"></span></label>
+<label class="nm">Nama pemain 2<span><img data-gambar="pion-rawa" alt=""><input id="nama2" maxlength="18" value="Swamp Keeper" style="border-color:#ea7f3f"></span></label>
+<div class="cek"><label><input type="checkbox" id="ai" checked>Pemain 2 komputer</label><label><input type="checkbox" id="ajr" checked>Tunjukkan cara main dulu</label></div>
+<button class="go" id="mulai">Mulai main</button>
+</div>
+</div>
+</section>
+
+<section class="layar" id="main" hidden>
+<header><h1>Foodchain</h1><div id="jam" role="timer"></div><div id="info"></div>
+<nav><button class="btn" id="b-menu">Menu</button><button class="btn" id="b-cara">Cara bermain</button><button class="btn" id="b-suara" aria-pressed="true">Suara nyala</button></nav></header>
+<div class="arena">
+<div class="papan"><div class="dlm"><div class="kayu"><div class="bid" id="bid"></div></div></div></div>
+<aside class="samping">
+<div class="pm" id="pm"></div>
+<div class="gil"><svg id="dadu" viewBox="0 0 104 108" role="img"></svg><div><h2 id="gilh"></h2><p id="kata" aria-live="polite"></p><button class="go" id="kocok">Kocok dadu</button></div></div>
+<div><h3 id="tgnh"></h3><div class="tgn" id="tgn"></div></div>
+</aside>
+</div>
+</section>
+
+<section class="layar" id="cara" hidden><div class="isi">
+<header class="atas"><h1>Cara bermain</h1><div style="display:flex;gap:10px"><button class="btn" id="c-ajar">Lihat animasinya</button><button class="btn balik">Kembali</button></div></header>
+<p style="font-size:19px;max-width:860px">Kocok dadu, lalu buka satu kartu soal. Jawaban benar membuat pionmu maju. Saat waktu habis, pemain yang posisinya paling tinggi menang. Sampai di petak 100 berarti menang saat itu juga.</p>
+<div class="atr">
+<section><img data-gambar="kartu-fotosintesis" alt=""><h2>Pilih kartu, jawab soal</h2><p>Pilih satu dari tiga kartu tertutup. Isinya satu soal dan bonus langkah. Benar berarti maju sesuai dadu ditambah bonus, salah berarti diam.</p><p>Makin ke atas, soalnya makin sulit. Kalau salah dua kali beruntun, soal berikutnya lebih mudah.</p><p>Tiga kali benar beruntun dapat bonus 3 langkah. Di 30 detik terakhir semua langkah maju jadi dobel.</p></section>
+<section><img data-gambar="org-ular" alt=""><h2>Ular, tangga, dan lawan</h2><p>Kaki tangga langsung membawamu naik, kepala ular langsung menurunkanmu. Tiap ular adalah gangguan ekosistem, seperti limbah, pestisida, dan kebakaran.</p><p>Berhenti di petak lawan? Lawan terdesak mundur 3 petak.</p></section>
+<section><img data-gambar="kartu-dekomposer" alt=""><h2>Petak ungu memberi magic card</h2><p>Tingkatnya sama dengan kartu soal yang baru kamu jawab: soal Hard memberi kartu Hard. Simpan paling banyak tiga.</p><p>Pakai satu magic card tiap giliran, sebelum mengocok dadu.</p></section>
+</div></div></section>
+
+<section class="layar" id="akhir" hidden><div class="isi">
+<div class="juara"><img class="el" data-gambar="org-elang" alt=""><img class="pi" id="a-pion" alt=""></div>
+<div class="kn"><h1 id="a-judul"></h1><p id="a-ket" style="font-size:18px;color:#e3ead9"></p><div class="skor" id="a-skor"></div>
+<div id="a-ulang"></div>
+<div style="display:flex;gap:14px;flex-wrap:wrap"><button class="go" id="a-lagi">Main lagi</button><button class="btn" data-ke="menu" style="min-height:52px;background:var(--hijau)">Kembali ke menu</button></div></div>
+</div></section>
+
+<section id="ajar" hidden aria-label="Animasi cara main">
+<h2 id="aj"></h2><div class="pgw"><div class="pg" id="pg"></div></div><p id="ak" aria-live="polite"></p><div id="ttk"></div>
+<div class="bw2"><button class="btn" id="al">Lewati</button><button class="go" id="an">Lanjut</button></div>
+</section>
+<dialog id="dlg"></dialog>
+
+<script src="../js/aset.js"></script>
+<script src="../js/soal.js"></script>
+<script src="../js/game.js"></script>
+</body>
+</html>
